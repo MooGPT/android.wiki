@@ -14,5 +14,5 @@ Screenshot API:
 
 ![Screenshot](https://virtualcards.shopping/img/ChatGPTAPI/8.webp)
 
-* Click 󱉗 turn off key.
-* Click 󰄲 checkbox.
+* Type an 󱉗 turn off key.
+* Click send 󰒊 icon.
