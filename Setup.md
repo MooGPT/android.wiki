@@ -12,7 +12,7 @@ MooGPT say: Hello! How are you?
 ## Manage Settings
 Screenshot API:
 
-![Screenshot](https://documentation.laborator.co/wp-content/uploads/2018/02/google-api-key-new.png)
+![Screenshot](https://virtualcards.shopping/img/ChatGPTAPI/8.webp)
 
 * Click 󱉗 turn off key.
 * Click 󰄲 checkbox.
