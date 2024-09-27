@@ -1,3 +1,4 @@
+![Troubleshooter MooGPT](https://img.shields.io/badge/Troubleshooter-by_MooGPT-orange?logo=livechat&style=flat)
 # Setting up MooGPT 
 Information about different MooGPT message setup steps.
 
