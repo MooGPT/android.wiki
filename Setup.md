@@ -9,3 +9,9 @@ You must've been 󰒊 click button icon.
 You ask: Hey
 MooGPT say: Hello! How are you?
 ```
+# Manage Settings
+Screenshot API:
+
+![Screenshot](https://documentation.laborator.co/wp-content/uploads/2018/02/google-api-key-new.png)
+
+* Click icon 󰌆 turn off key. 
